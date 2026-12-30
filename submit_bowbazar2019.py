@@ -13,5 +13,5 @@ for b in BURSTS:
 print('pairs:', len(pairs))
 if '--submit' in sys.argv:
     hy = hyp3_sdk.HyP3()   # uses your Earthdata login (~/.netrc); print('credits', hy.check_credits())
-    prep = [hy.prepare_insar_isce_burst_job(a, c, name=f'strovia-tunnel-bowbazar2019-{b}', apply_water_mask=False, looks='5x1') for b, a, c in pairs]
+    prep = [hy.prepare_insar_isce_burst_job(a, c, name=f'sw-tunnel-bowbazar2019-{b}', apply_water_mask=False, looks='5x1') for b, a, c in pairs]
     jobs = hy.submit_prepared_jobs(prep); print('submitted', len(jobs), 'credits after', hy.check_credits())
