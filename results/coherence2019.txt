@@ -1,0 +1,16 @@
+bow-asc pairs across 6 others 57 spans [12, 24, 36] noise 0.057 | Bowbazar median z -0.08 min -5.23
+bow-dsc pairs across 6 others 54 spans [12, 24, 36] noise 0.037 | Bowbazar median z 0.20 min -7.41
+clusters with loss in both orbits within 1.5 km of tunnel: 18
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (3, 22.56783, 88.37426, -3.6, -5.8, 773, 111)
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (4, 22.56872, 88.37543, -3.8, -7.3, 899, 155)
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (3, 22.57032, 88.37856, -3.3, -5.5, 1274, 163)
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (5, 22.57831, 88.37397, -3.8, -9.2, 1522, 1172)
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (12, 22.57409, 88.38113, -4.5, -4.7, 1662, 415)
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (7, 22.55576, 88.34905, -3.4, -4.5, 1733, 835)
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (9, 22.57809, 88.37844, -4.6, -3.8, 1739, 942)
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (3, 22.57027, 88.38401, -4.5, -5.7, 1812, 27)
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (3, 22.55161, 88.34843, -4.3, -3.8, 2106, 1315)
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (3, 22.57425, 88.34067, -3.2, -5.0, 2357, 876)
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (6, 22.58918, 88.34821, -3.6, -3.8, 2915, 919)
+  px,lat,lon,zA,zD,m to Bowbazar,m to tunnel (4, 22.58241, 88.33744, -4.0, -5.1, 3099, 203)
+share of ring pixels with both below -2: 0.0110 ; Bowbazar 0.0027

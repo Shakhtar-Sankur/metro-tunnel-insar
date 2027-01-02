@@ -1,0 +1,16 @@
+bow-asc (23, 477, 571) 634640.0 2499400.0 20.0 9122 2019-05-01 2020-01-20 median coherence 0.96
+bow-dsc (22, 477, 571) 634640.0 2499400.0 20.0 9122 2019-05-04 2020-01-23 median coherence 0.95
+bow-asc dates before/after 8 7 noise level 2.28 mm
+bow-dsc dates before/after 3 8 noise level 1.52 mm
+pixels tunnel 9195 control 44978 | single-pixel detections 0 | clusters 0
+RESULT: NOT DETECTED
+Bowbazar pixels 1476 of 1478 asc median 1.4 min -2.7 p5 -0.8 | dsc median -0.6 min -3.4 p5 -1.8
+Bowbazar pixels lost to low coherence 2 | same share, control ring 0.13 vs Bowbazar 0.00
+   lowest at Bowbazar 22.56606 88.36918 asc -1.6 dsc -2.3
+   lowest at Bowbazar 22.56480 88.36898 asc -2.7 dsc -1.2
+   lowest at Bowbazar 22.56776 88.36064 asc -0.7 dsc -3.0
+   lowest at Bowbazar 22.56697 88.36939 asc -1.5 dsc -2.1
+   lowest at Bowbazar 22.56606 88.36977 asc -1.5 dsc -2.0
+   lowest at Bowbazar 22.56787 88.36901 asc -0.7 dsc -2.6
+   lowest at Bowbazar 22.56606 88.36957 asc -2.1 dsc -1.2
+   lowest at Bowbazar 22.56516 88.36898 asc -2.0 dsc -1.2
